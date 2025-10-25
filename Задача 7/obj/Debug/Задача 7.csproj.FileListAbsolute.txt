@@ -1,0 +1,8 @@
+D:\Daskalo\Задачи за среден 3\Задача 7\bin\Debug\Задача 7.exe.config
+D:\Daskalo\Задачи за среден 3\Задача 7\bin\Debug\Задача 7.exe
+D:\Daskalo\Задачи за среден 3\Задача 7\bin\Debug\Задача 7.pdb
+D:\Daskalo\Задачи за среден 3\Задача 7\obj\Debug\Задача 7.csproj.AssemblyReference.cache
+D:\Daskalo\Задачи за среден 3\Задача 7\obj\Debug\Задача 7.csproj.CoreCompileInputs.cache
+D:\Daskalo\Задачи за среден 3\Задача 7\obj\Debug\Задача 7.exe
+D:\Daskalo\Задачи за среден 3\Задача 7\obj\Debug\Задача 7.pdb
+D:\Daskalo\Задачи за среден 3\Задача 7\obj\Debug\Задача 7.exe.config

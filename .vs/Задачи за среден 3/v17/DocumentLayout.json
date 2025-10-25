@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7693AD57-3E28-44CC-8631-8F9764FD9B38}|\u0417\u0430\u0434\u0430\u0447\u0430 7\\\u0417\u0430\u0434\u0430\u0447\u0430 7.csproj|d:\\daskalo\\\u0437\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0437\u0430\u0434\u0430\u0447\u0430 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7693AD57-3E28-44CC-8631-8F9764FD9B38}|\u0417\u0430\u0434\u0430\u0447\u0430 7\\\u0417\u0430\u0434\u0430\u0447\u0430 7.csproj|solutionrelative:\u0437\u0430\u0434\u0430\u0447\u0430 7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2B82619-740B-4767-8D50-8AB4A721BBEC}|\u0417\u0430\u0434\u0430\u0447\u0430 2\\\u0417\u0430\u0434\u0430\u0447\u0430 2.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0437\u0430\u0434\u0430\u0447\u0430 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2B82619-740B-4767-8D50-8AB4A721BBEC}|\u0417\u0430\u0434\u0430\u0447\u0430 2\\\u0417\u0430\u0434\u0430\u0447\u0430 2.csproj|solutionrelative:\u0437\u0430\u0434\u0430\u0447\u0430 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A2B6D67-4109-4615-A168-3BD668123B23}|zad 1\\zad 1.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zad 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A2B6D67-4109-4615-A168-3BD668123B23}|zad 1\\zad 1.csproj|solutionrelative:zad 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{716A224D-01EF-4BBA-8451-ADDF2558B545}|Zadacha4\\Zadacha4.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zadacha4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{716A224D-01EF-4BBA-8451-ADDF2558B545}|Zadacha4\\Zadacha4.csproj|solutionrelative:zadacha4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41425233-B976-4186-876F-6E72141A6CE1}|Zadacha5\\Zadacha5.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zadacha5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41425233-B976-4186-876F-6E72141A6CE1}|Zadacha5\\Zadacha5.csproj|solutionrelative:zadacha5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8FAFF-2414-4E0B-9C67-C512310F7338}|Zadacha6\\Zadacha6.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zadacha6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8FAFF-2414-4E0B-9C67-C512310F7338}|Zadacha6\\Zadacha6.csproj|solutionrelative:zadacha6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95B40FCA-5C6D-470E-9DF6-95DC23F77375}|Zadacha8\\Zadacha8.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zadacha8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95B40FCA-5C6D-470E-9DF6-95DC23F77375}|Zadacha8\\Zadacha8.csproj|solutionrelative:zadacha8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{248B0C33-6ABB-4031-8B3D-B750D5D69A51}|Zadacha9\\Zadacha12.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zadacha9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{248B0C33-6ABB-4031-8B3D-B750D5D69A51}|Zadacha9\\Zadacha12.csproj|solutionrelative:zadacha9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{786F3341-0D9C-4CBE-B9C1-B04596DD953B}|Zad9\\Zad9.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zad9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{786F3341-0D9C-4CBE-B9C1-B04596DD953B}|Zad9\\Zad9.csproj|solutionrelative:zad9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE5F7CD4-F4B9-425B-9C4C-9547C977084A}|Zadacha10\\Zadacha10.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zadacha10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE5F7CD4-F4B9-425B-9C4C-9547C977084A}|Zadacha10\\Zadacha10.csproj|solutionrelative:zadacha10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE5F7CD4-F4B9-425B-9C4C-9547C977084A}|Zadacha10\\Zadacha10.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zadacha10\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE5F7CD4-F4B9-425B-9C4C-9547C977084A}|Zadacha10\\Zadacha10.csproj|solutionrelative:zadacha10\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{786F3341-0D9C-4CBE-B9C1-B04596DD953B}|Zad9\\Zad9.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zad9\\izchisleniq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{786F3341-0D9C-4CBE-B9C1-B04596DD953B}|Zad9\\Zad9.csproj|solutionrelative:zad9\\izchisleniq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C99A2465-1CBA-4130-AECE-E9FC2E211FC5}|Zadacha11\\Zadacha11.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zadacha11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C99A2465-1CBA-4130-AECE-E9FC2E211FC5}|Zadacha11\\Zadacha11.csproj|solutionrelative:zadacha11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D15B109-FD88-45C2-9038-9963DC6267B8}|\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3.csproj|D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0437\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D15B109-FD88-45C2-9038-9963DC6267B8}|\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3.csproj|solutionrelative:\u0437\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha11\\Program.cs",
+              "RelativeDocumentMoniker": "Zadacha11\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha11\\Program.cs",
+              "RelativeToolTip": "Zadacha11\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:47:38.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Izchisleniq.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zad9\\Izchisleniq.cs",
+              "RelativeDocumentMoniker": "Zad9\\Izchisleniq.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zad9\\Izchisleniq.cs",
+              "RelativeToolTip": "Zad9\\Izchisleniq.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:33:44.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha10\\Car.cs",
+              "RelativeDocumentMoniker": "Zadacha10\\Car.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha10\\Car.cs",
+              "RelativeToolTip": "Zadacha10\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:46:34.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha10\\Program.cs",
+              "RelativeDocumentMoniker": "Zadacha10\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha10\\Program.cs",
+              "RelativeToolTip": "Zadacha10\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:46:14.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zad9\\Program.cs",
+              "RelativeDocumentMoniker": "Zad9\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zad9\\Program.cs",
+              "RelativeToolTip": "Zad9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:34:52.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha9\\Program.cs",
+              "RelativeDocumentMoniker": "Zadacha9\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha9\\Program.cs",
+              "RelativeToolTip": "Zadacha9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:36:19.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha8\\Program.cs",
+              "RelativeDocumentMoniker": "Zadacha8\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha8\\Program.cs",
+              "RelativeToolTip": "Zadacha8\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:32:06.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha6\\Program.cs",
+              "RelativeDocumentMoniker": "Zadacha6\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha6\\Program.cs",
+              "RelativeToolTip": "Zadacha6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:25:42.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha5\\Program.cs",
+              "RelativeDocumentMoniker": "Zadacha5\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha5\\Program.cs",
+              "RelativeToolTip": "Zadacha5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:07:05.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha4\\Program.cs",
+              "RelativeDocumentMoniker": "Zadacha4\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Zadacha4\\Program.cs",
+              "RelativeToolTip": "Zadacha4\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:23:33.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zad 1\\Program.cs",
+              "RelativeDocumentMoniker": "zad 1\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\zad 1\\Program.cs",
+              "RelativeToolTip": "zad 1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:53:41.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0417\u0430\u0434\u0430\u0447\u0430 2\\Program.cs",
+              "RelativeDocumentMoniker": "\u0417\u0430\u0434\u0430\u0447\u0430 2\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0417\u0430\u0434\u0430\u0447\u0430 2\\Program.cs",
+              "RelativeToolTip": "\u0417\u0430\u0434\u0430\u0447\u0430 2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:51:41.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0417\u0430\u0434\u0430\u0447\u0430 7\\Program.cs",
+              "RelativeDocumentMoniker": "\u0417\u0430\u0434\u0430\u0447\u0430 7\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0417\u0430\u0434\u0430\u0447\u0430 7\\Program.cs",
+              "RelativeToolTip": "\u0417\u0430\u0434\u0430\u0447\u0430 7\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:22:27.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Program.cs",
+              "RelativeDocumentMoniker": "\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Program.cs",
+              "ToolTip": "D:\\Daskalo\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Program.cs",
+              "RelativeToolTip": "\u0417\u0430\u0434\u0430\u0447\u0438 \u0437\u0430 \u0441\u0440\u0435\u0434\u0435\u043D 3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:09:55.999Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
